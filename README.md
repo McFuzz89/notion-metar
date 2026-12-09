@@ -8,7 +8,7 @@ A Notion Worker and Custom Agent setup that pulls live and historical aviation w
 
 ## What It Does
 
-All weather parsing, math, and asset selection is handled deterministically in the Worker (TypeScript) so the Notion Custom Agent doesn't have to guess or hallucinate numbers:
+All weather parsing, math, and asset selection is handled deterministically in the Worker (TypeScript) so the Notion Custom Agent to avoid guessing/hallucinations:
 
 - **`getCurrentMetar`** — Pulls the latest METAR for all 10 airfields (or a specific subset) and returns:
   - Human-readable weather summary with matching weather emoji and 24-hour local (Pacific) + UTC timestamps
